@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects Showcase</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: white;
+    }
+
+    nav {
+      width: 100%;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background: rgba(0, 0, 0, 0.9);
+      backdrop-filter: blur(10px);
+      flex-wrap: wrap;
+      background-color: transparent;
+    }
+
+ nav .logo {
+    font-size: 32px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #24a552, #00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    letter-spacing: 2px;
+    transition: transform 0.3s ease;
+}
+
+nav .logo:hover {
+    transform: scale(1.1);
+}
+
+
+    nav ul {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      text-decoration: none;
+    }
+nav ul li{
+    list-style: none;
+}
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 18px;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 25px;
+      background: #24a552;
+      transition: all 0.3s ease;
+   
+    }
+
+    nav ul li a:hover {
+      background: #e2e4e7;
+      color: #141e30;
+    }
+
+    section {
+      min-height: 100vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 20px;
+      scroll-margin-top: 80px;
+      text-align: center;
+    }
+
+    section h1 {
+      font-size: 70px;
+      font-weight: 800;
+      margin-bottom: 50px;
+      color: #e2e2e2;
+    }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+
+    .images img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 20px;
+      flex: 1 1 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .images img:hover {
+      transform: scale(1.05);
+    }
+
+    section p {
+      font-size: 24px;
+      line-height: 1.8;
+      max-width: 1000px;
+      margin-bottom: 20px;
+      color: #f0f0f0;
+    }
+
+    section ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 15px;
+    }
+
+    section ul li {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: white;
+    }
+
+   .btn a {
+      margin-top: 30px;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #fff;
+      font-weight: bold;
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      display: inline-block;
+      transition: all 0.3s ease;
+      text-decoration: none;
+  }
+
+  .btn a:hover {
+      background: linear-gradient(135deg, #e2e4e7, #a8abb0);
+      color: #141e30;
+      transform: translateY(-3px);
+  }
+
+
+    @media (max-width: 1024px) {
+      section h1 {
+        font-size: 55px;
+      }
+
+      section p {
+        font-size: 20px;
+      }
+
+      .images img {
+        max-width: 300px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section h1 {
+        font-size: 45px;
+      }
+
+      section p {
+        font-size: 18px;
+      }
+
+      .images img {
+        max-width: 250px;
+      }
+
+      nav ul li a {
+        font-size: 16px;
+        padding: 8px 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      section h1 {
+        font-size: 36px;
+      }
+
+      section p {
+        font-size: 16px;
+      }
+
+      .images img {
+        max-width: 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="logo"> Harshit Projects</div>
+    <ul>
+      <li><a href="#first">First Project</a></li>
+      <li><a href="#second">Second Project</a></li>
+      <li><a href="#third">Third Project</a></li>
+    </ul>
+  </nav>
+
+  <section id="first">
+    <h1>First Project</h1>
+    <div class="images">
+      <img src="firstweb.png" alt="">
+      <img src="firstweb2.png" alt="">
+      <img src="firstweb3.png" alt="">
+      <img src="firstweb4.png" alt="">
+    </div>
+    <p><b>🎉 Independence Day Website</b></p>
+    <p>This interactive web page is built using HTML, CSS, and JavaScript with beautiful animations and interactivity.</p>
+    <p>Fully responsive and visually attractive on black background.</p>
+ <div class="btn">
+  <a href="https://github.com/harshit-singh123" target="_blank" rel="noopener noreferrer">
+    GitHub Link
+  </a>
+</div>
+  </section>
+
+  <section id="second">
+    <h1>Second Project</h1>
+    <div class="images">
+      <img src="secondw.png" alt="">
+    </div>
+    <p><b>🌡 Celsius ↔ Fahrenheit Converter</b></p>
+    <p>A temperature conversion calculator built with HTML, CSS, and JavaScript.</p>
+    <ul>
+      <li>HTML: Input fields & layout</li>
+      <li>CSS: Clean, responsive styling</li>
+      <li>JS: Conversion logic & validation</li>
+    </ul>
+    <div class="btn">
+  <a href="https://github.com/harshit-singh123" target="_blank" rel="noopener noreferrer">
+    GitHub Link
+  </a>
+</div>
+  </section>
+
+  <section id="third">
+    <h1>Third Project</h1>
+    <div class="images">
+      <img src="thirdw.png" alt="">
+      <img src="thirdw2.png" alt="">
+      <img src="thirdw3.png" alt="">
+      <img src="thirdw4.png" alt="">
+    </div>
+    <p><b>🚗 CarReviewX</b> is a responsive car review website using HTML + CSS.</p>
+    <ul>
+      <li>✔️ Honest & unbiased reviews</li>
+      <li>✔️ Car buy & sell options</li>
+      <li>✔️ Accurate valuation tool</li>
+      <li>✔️ Insurance & safety guidance</li>
+      <li>✔️ Blogs & learning courses</li>
+    </ul>
+<div class="btn">
+  <a href="https://github.com/harshit-singh123" target="_blank" rel="noopener noreferrer">
+    GitHub Link
+  </a>
+</div>
+  </section>
+</body>
+
+</html>
